@@ -3,8 +3,8 @@
   "name": "xtheos",
   "description": "xtheos harness 源(com.summer.xtheos)",
   "keep_versions": 4,
-  "hash": "4d993efbc9de1c4962337c6f85122ff06c310162d38015091708968c79c9e3bb",
-  "updated_at": "2026-11-27T16:29:54Z",
+  "hash": "dffa146bea89f828376d7459d70364e88084125c078da6fce4c849a5a7c4027e",
+  "updated_at": "2026-11-28T15:02:59Z",
   "packages": {
     "com.summer.chain3": {
       "id": "com.summer.chain3",
@@ -1628,6 +1628,94 @@
               "deb": "debs/com.summer.xtheos_0.9.0-6+62e1bc_iphoneos-arm64e.deb",
               "size": 1549632,
               "sha256": "c876208d6f420e02147e3da7cd4cf66effcb8f967fc8ab8195e6377df7096e58"
+            }
+          }
+        }
+      ]
+    },
+    "com.summer.xttest-remote": {
+      "id": "com.summer.xttest-remote",
+      "name": "XTTestRemote",
+      "current_version": "0.0.1-2+5f805e",
+      "base_version": "0.0.1",
+      "hash": "3cae3707ec886182c599c28c3d39b30dc9fd70c9df26c2e54b2b3b480bec1e42",
+      "section": "Development",
+      "description": "A dynamic library built with xtheos",
+      "author": "cu",
+      "maintainer": "cu",
+      "has_framework": true,
+      "has_skills": true,
+      "release_notes": "# XTTest 0.0.1\n\n## 新功能\n- 新增 `XTTestRemote.framework`（`com.summer.xttest-remote`，仅依赖 `Conduit`）：提供 XCTest 风格全套断言宏、异常六种断言、`XTSkip*` / `XTWarn` / `XTExpectFailure`、`XTTestExpectation` / `XTPredicateExpectation` / `XTWaiter`、`XTAttachment` 以及 Tweak 侧 `XTRemoteCase`（反射注册全局 Conduit 服务 `xttest.<remoteIdentifier>`）\n- 新增 `XTTest.framework`（`com.summer.xttest`，强依赖 `XTCommand` + `XTTestRemote`）：提供一类一用例的 `XTTestCase`、继承式嵌套模块树（`+configureModule:`）、`XTModuleSpec` / `XTTestSpec` 必填校验、`XTRequirement` 环境依赖预检（`App` / `Deb` / `File` / `Custom`）、`XTTestRunner` 与终端/NDJSON 观察者、Conduit 四阶段远程驱动与崩溃 `.ips` 自动收集\n- 实现 `XTCommand` 零胶水隐式自动挂载 `test` 命令族（`run` / `list` / `info` / `check` / `exportcache`）与 `--xt-describe tests[]` 导出\n\n## 改进\n- 采用单向双库架构，确保 Tweak 宿主进程零 `XTCommand` 依赖，同时复共享断言与异步核心零代码重复\n- 规避 C++20/Objective-C++ `requires` 关键字冲突，统一使用 `spec.requirements` 属性（JSON 导出键保持 `\"requires\"`）\n\n## 修复\n- 修复工程初始模板中 `rootful` / `roothide` 打包目标 `XTHEOS_ENV` 配置偏差\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全越狱环境\n- `XTTestRemote` 依赖 `com.summer.conduit (>= 0.2.4)`；`XTTest` 依赖 `com.summer.xtcommand (>= 1.3.0)`、`com.summer.xttest-remote (>= 0.0.1)` 与 `com.summer.conduit (>= 0.2.4)`",
+      "environments": {
+        "rootful": {
+          "arch": "iphoneos-arm",
+          "depends": [
+            "com.summer.conduit (>= 0.2.4)",
+            "mobilesubstrate"
+          ],
+          "deb": "debs/com.summer.xttest-remote_0.0.1-2+5f805e_iphoneos-arm.deb",
+          "size": 74264,
+          "sha256": "3715e70922cd1d0fc427959d953449524c8b974a241bc9e4ba7d6bef5e10d123"
+        },
+        "rootless": {
+          "arch": "iphoneos-arm64",
+          "depends": [
+            "com.summer.conduit (>= 0.2.4)",
+            "ellekit"
+          ],
+          "deb": "debs/com.summer.xttest-remote_0.0.1-2+5f805e_iphoneos-arm64.deb",
+          "size": 74286,
+          "sha256": "e11e55bb519f7222457d5cebc5eab64b01dcc7b76b51515b6c8b50d8a9f52064"
+        },
+        "roothide": {
+          "arch": "iphoneos-arm64e",
+          "depends": [
+            "com.summer.conduit (>= 0.2.4)",
+            "ellekit"
+          ],
+          "deb": "debs/com.summer.xttest-remote_0.0.1-2+5f805e_iphoneos-arm64e.deb",
+          "size": 74264,
+          "sha256": "6e3522b1802bb726a5734170bd58b6f0e3ecd841bc6e604b412cfc64c8743cef"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.0.1-2+5f805e",
+          "base_version": "0.0.1",
+          "hash": "3cae3707ec886182c599c28c3d39b30dc9fd70c9df26c2e54b2b3b480bec1e42",
+          "release_notes": "# XTTest 0.0.1\n\n## 新功能\n- 新增 `XTTestRemote.framework`（`com.summer.xttest-remote`，仅依赖 `Conduit`）：提供 XCTest 风格全套断言宏、异常六种断言、`XTSkip*` / `XTWarn` / `XTExpectFailure`、`XTTestExpectation` / `XTPredicateExpectation` / `XTWaiter`、`XTAttachment` 以及 Tweak 侧 `XTRemoteCase`（反射注册全局 Conduit 服务 `xttest.<remoteIdentifier>`）\n- 新增 `XTTest.framework`（`com.summer.xttest`，强依赖 `XTCommand` + `XTTestRemote`）：提供一类一用例的 `XTTestCase`、继承式嵌套模块树（`+configureModule:`）、`XTModuleSpec` / `XTTestSpec` 必填校验、`XTRequirement` 环境依赖预检（`App` / `Deb` / `File` / `Custom`）、`XTTestRunner` 与终端/NDJSON 观察者、Conduit 四阶段远程驱动与崩溃 `.ips` 自动收集\n- 实现 `XTCommand` 零胶水隐式自动挂载 `test` 命令族（`run` / `list` / `info` / `check` / `exportcache`）与 `--xt-describe tests[]` 导出\n\n## 改进\n- 采用单向双库架构，确保 Tweak 宿主进程零 `XTCommand` 依赖，同时复共享断言与异步核心零代码重复\n- 规避 C++20/Objective-C++ `requires` 关键字冲突，统一使用 `spec.requirements` 属性（JSON 导出键保持 `\"requires\"`）\n\n## 修复\n- 修复工程初始模板中 `rootful` / `roothide` 打包目标 `XTHEOS_ENV` 配置偏差\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全越狱环境\n- `XTTestRemote` 依赖 `com.summer.conduit (>= 0.2.4)`；`XTTest` 依赖 `com.summer.xtcommand (>= 1.3.0)`、`com.summer.xttest-remote (>= 0.0.1)` 与 `com.summer.conduit (>= 0.2.4)`",
+          "has_framework": true,
+          "has_skills": true,
+          "environments": {
+            "rootful": {
+              "arch": "iphoneos-arm",
+              "depends": [
+                "com.summer.conduit (>= 0.2.4)",
+                "mobilesubstrate"
+              ],
+              "deb": "debs/com.summer.xttest-remote_0.0.1-2+5f805e_iphoneos-arm.deb",
+              "size": 74264,
+              "sha256": "3715e70922cd1d0fc427959d953449524c8b974a241bc9e4ba7d6bef5e10d123"
+            },
+            "rootless": {
+              "arch": "iphoneos-arm64",
+              "depends": [
+                "com.summer.conduit (>= 0.2.4)",
+                "ellekit"
+              ],
+              "deb": "debs/com.summer.xttest-remote_0.0.1-2+5f805e_iphoneos-arm64.deb",
+              "size": 74286,
+              "sha256": "e11e55bb519f7222457d5cebc5eab64b01dcc7b76b51515b6c8b50d8a9f52064"
+            },
+            "roothide": {
+              "arch": "iphoneos-arm64e",
+              "depends": [
+                "com.summer.conduit (>= 0.2.4)",
+                "ellekit"
+              ],
+              "deb": "debs/com.summer.xttest-remote_0.0.1-2+5f805e_iphoneos-arm64e.deb",
+              "size": 74264,
+              "sha256": "6e3522b1802bb726a5734170bd58b6f0e3ecd841bc6e604b412cfc64c8743cef"
             }
           }
         }
