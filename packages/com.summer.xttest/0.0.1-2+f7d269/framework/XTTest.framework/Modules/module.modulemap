@@ -1,0 +1,6 @@
+framework module XTTest {
+  umbrella header "XTTest.h"
+  export *
+
+  module * { export * }
+}
