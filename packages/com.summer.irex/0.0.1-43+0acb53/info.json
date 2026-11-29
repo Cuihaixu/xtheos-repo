@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "name": "IREX",
+  "id": "com.summer.irex",
+  "package": "com.summer.irex",
+  "version": "0.0.1-43+0acb53",
+  "base_version": "0.0.1",
+  "build": "43+0acb53",
+  "type": "dynamic",
+  "section": "Utilities",
+  "envs": [
+    "rootful",
+    "rootless",
+    "roothide"
+  ],
+  "author": "cu",
+  "authors": "cu",
+  "maintainer": "cu",
+  "description": "A jailbreak package (a command-line tool, a dynamic library) built with xtheos",
+  "depends": "com.summer.xtcommand, mobilesubstrate",
+  "git_commit": "0acb53",
+  "built_at": "2026-11-29T02:15:50Z",
+  "origin": {
+    "kind": "dist",
+    "from": "/Users/cu/Documents/Reverse/ios-tools/IREX",
+    "commit": "0acb531",
+    "machine": "cu-cu-Mac-mini-035059",
+    "time": "2026-11-29T02:15:50Z"
+  },
+  "install_name": "/usr/lib/IREX.framework/IREX",
+  "hash": "1b473549e3d9b59aae213acaa893e59c0f4404087cf912bb90f35863bfadeea9",
+  "has_framework": true,
+  "has_skills": true,
+  "release_notes": "# IREX 0.0.1\n\n## 新功能\n- 三种越狱环境的开发包同时包含 IREX 动态库与 rex 命令行入口。\n\n## 改进\n- 无\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低部署版本为 iOS 14.0。",
+  "environments": {
+    "rootful": {
+      "arch": "iphoneos-arm",
+      "depends": [
+        "com.summer.xtcommand",
+        "mobilesubstrate"
+      ],
+      "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm.deb",
+      "size": 5509896,
+      "sha256": "a4876308b5ed4c30575c0eec5ab49add70761c2b7edbc8487b28d41fb8d8b628"
+    },
+    "rootless": {
+      "arch": "iphoneos-arm64",
+      "depends": [
+        "com.summer.xtcommand",
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm64.deb",
+      "size": 5509902,
+      "sha256": "efd46c6fd91e4e79600d0b895438eb876b2d8e7dde952fdb79054db0c648543b"
+    },
+    "roothide": {
+      "arch": "iphoneos-arm64e",
+      "depends": [
+        "com.summer.xtcommand",
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm64e.deb",
+      "size": 5509908,
+      "sha256": "56d25d3e978cea64b09bb2fc955c0d3b9e8122c3ae76441eda179e6dc6b0d04a"
+    }
+  }
+}

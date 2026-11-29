@@ -3,8 +3,8 @@
   "name": "xtheos",
   "description": "xtheos harness 源(com.summer.xtheos)",
   "keep_versions": 4,
-  "hash": "693e366046b30416efd1a10deeed6b33f070b301a8e555b2591b6c7ba628d431",
-  "updated_at": "2026-11-28T15:04:33Z",
+  "hash": "6b6c31148e680d4a0c1b60c35ea3d04ad81fb2892a19b3fc8cfca73b205364b7",
+  "updated_at": "2026-11-29T02:16:03Z",
   "packages": {
     "com.summer.chain3": {
       "id": "com.summer.chain3",
@@ -1019,6 +1019,94 @@
               "deb": "debs/com.summer.iremotekit_1.6.3-4+ed3079_iphoneos-arm64e.deb",
               "size": 787766,
               "sha256": "7cc7d25801de3f5152eb2fceb832faadc86c3c68821d81c0f39b824fef34b33b"
+            }
+          }
+        }
+      ]
+    },
+    "com.summer.irex": {
+      "id": "com.summer.irex",
+      "name": "IREX",
+      "current_version": "0.0.1-43+0acb53",
+      "base_version": "0.0.1",
+      "hash": "1b473549e3d9b59aae213acaa893e59c0f4404087cf912bb90f35863bfadeea9",
+      "section": "Utilities",
+      "description": "A jailbreak package (a command-line tool, a dynamic library) built with xtheos",
+      "author": "cu",
+      "maintainer": "cu",
+      "has_framework": true,
+      "has_skills": true,
+      "release_notes": "# IREX 0.0.1\n\n## 新功能\n- 三种越狱环境的开发包同时包含 IREX 动态库与 rex 命令行入口。\n\n## 改进\n- 无\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低部署版本为 iOS 14.0。",
+      "environments": {
+        "rootful": {
+          "arch": "iphoneos-arm",
+          "depends": [
+            "com.summer.xtcommand",
+            "mobilesubstrate"
+          ],
+          "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm.deb",
+          "size": 5509896,
+          "sha256": "a4876308b5ed4c30575c0eec5ab49add70761c2b7edbc8487b28d41fb8d8b628"
+        },
+        "rootless": {
+          "arch": "iphoneos-arm64",
+          "depends": [
+            "com.summer.xtcommand",
+            "ellekit"
+          ],
+          "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm64.deb",
+          "size": 5509902,
+          "sha256": "efd46c6fd91e4e79600d0b895438eb876b2d8e7dde952fdb79054db0c648543b"
+        },
+        "roothide": {
+          "arch": "iphoneos-arm64e",
+          "depends": [
+            "com.summer.xtcommand",
+            "ellekit"
+          ],
+          "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm64e.deb",
+          "size": 5509908,
+          "sha256": "56d25d3e978cea64b09bb2fc955c0d3b9e8122c3ae76441eda179e6dc6b0d04a"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.0.1-43+0acb53",
+          "base_version": "0.0.1",
+          "hash": "1b473549e3d9b59aae213acaa893e59c0f4404087cf912bb90f35863bfadeea9",
+          "release_notes": "# IREX 0.0.1\n\n## 新功能\n- 三种越狱环境的开发包同时包含 IREX 动态库与 rex 命令行入口。\n\n## 改进\n- 无\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低部署版本为 iOS 14.0。",
+          "has_framework": true,
+          "has_skills": true,
+          "environments": {
+            "rootful": {
+              "arch": "iphoneos-arm",
+              "depends": [
+                "com.summer.xtcommand",
+                "mobilesubstrate"
+              ],
+              "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm.deb",
+              "size": 5509896,
+              "sha256": "a4876308b5ed4c30575c0eec5ab49add70761c2b7edbc8487b28d41fb8d8b628"
+            },
+            "rootless": {
+              "arch": "iphoneos-arm64",
+              "depends": [
+                "com.summer.xtcommand",
+                "ellekit"
+              ],
+              "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm64.deb",
+              "size": 5509902,
+              "sha256": "efd46c6fd91e4e79600d0b895438eb876b2d8e7dde952fdb79054db0c648543b"
+            },
+            "roothide": {
+              "arch": "iphoneos-arm64e",
+              "depends": [
+                "com.summer.xtcommand",
+                "ellekit"
+              ],
+              "deb": "debs/com.summer.irex_0.0.1-43+0acb53_iphoneos-arm64e.deb",
+              "size": 5509908,
+              "sha256": "56d25d3e978cea64b09bb2fc955c0d3b9e8122c3ae76441eda179e6dc6b0d04a"
             }
           }
         }

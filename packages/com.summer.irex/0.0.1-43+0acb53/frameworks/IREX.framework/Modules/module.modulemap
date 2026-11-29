@@ -1,0 +1,6 @@
+framework module IREX {
+  umbrella header "IREX.h"
+  export *
+
+  module * { export * }
+}
