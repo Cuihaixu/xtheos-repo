@@ -3,8 +3,8 @@
   "name": "xtheos",
   "description": "xtheos harness 源(com.summer.xtheos)",
   "keep_versions": 4,
-  "hash": "8d8cd6f2f1df4d5e794980accf60f5888571587d759e75f8e9e88692f2ebe31d",
-  "updated_at": "2026-11-29T12:01:53Z",
+  "hash": "ef8ebef777dd515c7f789aa8a4e7b1603bc4b0464c89ac2fe6125949026d5bab",
+  "updated_at": "2026-11-29T14:34:36Z",
   "packages": {
     "com.summer.chain3": {
       "id": "com.summer.chain3",
@@ -793,16 +793,16 @@
     "com.summer.irdebugkit": {
       "id": "com.summer.irdebugkit",
       "name": "IRDebugKit",
-      "current_version": "1.0.2-2+62b5eb",
-      "base_version": "1.0.2",
-      "hash": "1e9e7cee99a15058f0a9ce4a6937f24b807dc6732ccf784bc2cc262192758f6b",
+      "current_version": "1.1.0-1+bd296a",
+      "base_version": "1.1.0",
+      "hash": "186ed2a13d14c4f6b5632c392af13479b92591ac181feb43ddbe1500ce44ab2b",
       "section": "Utilities",
       "description": "A jailbreak package (a command-line tool, a dynamic library) built with xtheos",
       "author": "cu",
       "maintainer": "cu",
       "has_framework": true,
       "has_skills": false,
-      "release_notes": "# IRDebugKit 1.0.0\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，统一导出三环境（rootful / rootless / roothide）成品包与通用 vendor 编译桩\n\n## 改进\n- 移除废弃的 IRDebugKit-mac Target，统一使用两层 vendor 搜索路径与 5 级包信息继承\n- 升级 3 个 DEBIAN/control（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）并锁定部署版本为 iOS 14.0\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+      "release_notes": "# IRDebugKit 1.1.0\n\n## 新功能\n- 新增进程内调试代理 `IRDebugAgent.dylib`（基于 `IREX` + `Conduit`），支持统一动态库加载抽象与断连自动清理\n- 新增 `idg hook`（`func` 插桩、`rebind` 按模块桩重绑定、`patch`/`unpatch` 代码热补丁），支持 `--from` / `--match-reg` / `--match-str` / `--match-hex` / `--set` / `--regs` / `--bt` / `--dump` 与 JS API\n- 新增 `idg memory monitor start|stats` 与 `idg memory lookup`（L1 零注入查 stack/image/vm + L2 堆分配调用栈反查）\n- 新增 `idg trace sample`（零注入高频调用栈采样与热点函数排行）\n- 新增 `idg trace exec` 执行流追踪：\n  - L1 `--engine hw`（零注入 ARM64 硬件断点 + 单步，支持条件触发、智能跳过子调用、独占指令对保护与内存读写采集）\n  - L2 `--engine stalker | qbdi`（接入 `IREX` `RexTraceSession` + `RexTraceRecorder`，支持多线程原子抢占被动触发、`--call`/`--arg` 主动重放、实时进度推送与 `.rextrace` 落盘）\n- 新增 `idg roothide list|status|allow|block|reset` 管理 RootHide 注入白/黑名单\n- 全量迁移测试至 `XTTest` 框架，提供 `idg test` 设备端一键回归\n\n## 改进\n- 统一 `idg` CLI 过滤参数语法与 `--json` 结构化输出格式\n- `IRDebugKit` L1 零注入与 L2 按需注入职责解耦，RootHide 黑名单 App 下给出明确诊断提示\n\n## 修复\n- 修复 `memory lookup` 将 `MALLOC*` 堆区误判为共享缓存镜像的问题\n- 修复 `arm64e` 下堆分配栈帧含 PAC 签名位导致无法符号化的问题\n- 修复 `trace exec --engine stalker` 正常返回时 `stop_reason` 误报 `interrupted` 的问题\n\n## 升级与兼容性\n- 最低部署版本 iOS 14.0，兼容 rootful / rootless / roothide 全环境\n- L2 功能依赖设备端安装 `com.summer.irex` 与 `com.summer.conduit`",
       "environments": {
         "rootful": {
           "arch": "iphoneos-arm",
@@ -811,11 +811,15 @@
             "com.summer.iremotekit",
             "com.summer.xtcommand",
             "com.summer.chrtouchkit (>= 2.11.0)",
+            "com.summer.xttest (>= 0.0.1)",
+            "com.summer.xttest-remote (>= 0.0.1)",
+            "com.summer.irex (>= 0.0.1)",
+            "com.summer.conduit (>= 0.2.4)",
             "mobilesubstrate"
           ],
-          "deb": "debs/com.summer.irdebugkit_1.0.2-2+62b5eb_iphoneos-arm.deb",
-          "size": 12426,
-          "sha256": "bf6d78a74296c21b3d8f75f79a7970322cb2a607734b33744b466ac94efc5923"
+          "deb": "debs/com.summer.irdebugkit_1.1.0-1+bd296a_iphoneos-arm.deb",
+          "size": 1469220,
+          "sha256": "5977a07822d82deb4771b879d710d8ae730ec039f395203b00fbcd20d0e85539"
         },
         "rootless": {
           "arch": "iphoneos-arm64",
@@ -824,11 +828,15 @@
             "com.summer.iremotekit",
             "com.summer.xtcommand",
             "com.summer.chrtouchkit (>= 2.11.0)",
+            "com.summer.xttest (>= 0.0.1)",
+            "com.summer.xttest-remote (>= 0.0.1)",
+            "com.summer.irex (>= 0.0.1)",
+            "com.summer.conduit (>= 0.2.4)",
             "ellekit"
           ],
-          "deb": "debs/com.summer.irdebugkit_1.0.2-2+62b5eb_iphoneos-arm64.deb",
-          "size": 12444,
-          "sha256": "523407a8ff1c3ff14df415f1a091d4f035149c2a92187937092329b29b126855"
+          "deb": "debs/com.summer.irdebugkit_1.1.0-1+bd296a_iphoneos-arm64.deb",
+          "size": 1469244,
+          "sha256": "b3a465c4680c1d9638bf42e992539db17f75ed80198aea8ae1c939e66ee8a5a0"
         },
         "roothide": {
           "arch": "iphoneos-arm64e",
@@ -837,14 +845,79 @@
             "com.summer.iremotekit",
             "com.summer.xtcommand",
             "com.summer.chrtouchkit (>= 2.11.0)",
+            "com.summer.xttest (>= 0.0.1)",
+            "com.summer.xttest-remote (>= 0.0.1)",
+            "com.summer.irex (>= 0.0.1)",
+            "com.summer.conduit (>= 0.2.4)",
             "ellekit"
           ],
-          "deb": "debs/com.summer.irdebugkit_1.0.2-2+62b5eb_iphoneos-arm64e.deb",
-          "size": 12418,
-          "sha256": "99dbdee8ebe87a9e8fd90a387ce260a5e175a1864c4dd00314aacda376ea98dc"
+          "deb": "debs/com.summer.irdebugkit_1.1.0-1+bd296a_iphoneos-arm64e.deb",
+          "size": 1469224,
+          "sha256": "4da3fe64547ed22a32eea86e4d50244616bf9d8d31a22b768078062a63264b6f"
         }
       },
       "versions": [
+        {
+          "version": "1.1.0-1+bd296a",
+          "base_version": "1.1.0",
+          "hash": "186ed2a13d14c4f6b5632c392af13479b92591ac181feb43ddbe1500ce44ab2b",
+          "release_notes": "# IRDebugKit 1.1.0\n\n## 新功能\n- 新增进程内调试代理 `IRDebugAgent.dylib`（基于 `IREX` + `Conduit`），支持统一动态库加载抽象与断连自动清理\n- 新增 `idg hook`（`func` 插桩、`rebind` 按模块桩重绑定、`patch`/`unpatch` 代码热补丁），支持 `--from` / `--match-reg` / `--match-str` / `--match-hex` / `--set` / `--regs` / `--bt` / `--dump` 与 JS API\n- 新增 `idg memory monitor start|stats` 与 `idg memory lookup`（L1 零注入查 stack/image/vm + L2 堆分配调用栈反查）\n- 新增 `idg trace sample`（零注入高频调用栈采样与热点函数排行）\n- 新增 `idg trace exec` 执行流追踪：\n  - L1 `--engine hw`（零注入 ARM64 硬件断点 + 单步，支持条件触发、智能跳过子调用、独占指令对保护与内存读写采集）\n  - L2 `--engine stalker | qbdi`（接入 `IREX` `RexTraceSession` + `RexTraceRecorder`，支持多线程原子抢占被动触发、`--call`/`--arg` 主动重放、实时进度推送与 `.rextrace` 落盘）\n- 新增 `idg roothide list|status|allow|block|reset` 管理 RootHide 注入白/黑名单\n- 全量迁移测试至 `XTTest` 框架，提供 `idg test` 设备端一键回归\n\n## 改进\n- 统一 `idg` CLI 过滤参数语法与 `--json` 结构化输出格式\n- `IRDebugKit` L1 零注入与 L2 按需注入职责解耦，RootHide 黑名单 App 下给出明确诊断提示\n\n## 修复\n- 修复 `memory lookup` 将 `MALLOC*` 堆区误判为共享缓存镜像的问题\n- 修复 `arm64e` 下堆分配栈帧含 PAC 签名位导致无法符号化的问题\n- 修复 `trace exec --engine stalker` 正常返回时 `stop_reason` 误报 `interrupted` 的问题\n\n## 升级与兼容性\n- 最低部署版本 iOS 14.0，兼容 rootful / rootless / roothide 全环境\n- L2 功能依赖设备端安装 `com.summer.irex` 与 `com.summer.conduit`",
+          "has_framework": true,
+          "has_skills": false,
+          "environments": {
+            "rootful": {
+              "arch": "iphoneos-arm",
+              "depends": [
+                "com.summer.irautomationkit",
+                "com.summer.iremotekit",
+                "com.summer.xtcommand",
+                "com.summer.chrtouchkit (>= 2.11.0)",
+                "com.summer.xttest (>= 0.0.1)",
+                "com.summer.xttest-remote (>= 0.0.1)",
+                "com.summer.irex (>= 0.0.1)",
+                "com.summer.conduit (>= 0.2.4)",
+                "mobilesubstrate"
+              ],
+              "deb": "debs/com.summer.irdebugkit_1.1.0-1+bd296a_iphoneos-arm.deb",
+              "size": 1469220,
+              "sha256": "5977a07822d82deb4771b879d710d8ae730ec039f395203b00fbcd20d0e85539"
+            },
+            "rootless": {
+              "arch": "iphoneos-arm64",
+              "depends": [
+                "com.summer.irautomationkit",
+                "com.summer.iremotekit",
+                "com.summer.xtcommand",
+                "com.summer.chrtouchkit (>= 2.11.0)",
+                "com.summer.xttest (>= 0.0.1)",
+                "com.summer.xttest-remote (>= 0.0.1)",
+                "com.summer.irex (>= 0.0.1)",
+                "com.summer.conduit (>= 0.2.4)",
+                "ellekit"
+              ],
+              "deb": "debs/com.summer.irdebugkit_1.1.0-1+bd296a_iphoneos-arm64.deb",
+              "size": 1469244,
+              "sha256": "b3a465c4680c1d9638bf42e992539db17f75ed80198aea8ae1c939e66ee8a5a0"
+            },
+            "roothide": {
+              "arch": "iphoneos-arm64e",
+              "depends": [
+                "com.summer.irautomationkit",
+                "com.summer.iremotekit",
+                "com.summer.xtcommand",
+                "com.summer.chrtouchkit (>= 2.11.0)",
+                "com.summer.xttest (>= 0.0.1)",
+                "com.summer.xttest-remote (>= 0.0.1)",
+                "com.summer.irex (>= 0.0.1)",
+                "com.summer.conduit (>= 0.2.4)",
+                "ellekit"
+              ],
+              "deb": "debs/com.summer.irdebugkit_1.1.0-1+bd296a_iphoneos-arm64e.deb",
+              "size": 1469224,
+              "sha256": "4da3fe64547ed22a32eea86e4d50244616bf9d8d31a22b768078062a63264b6f"
+            }
+          }
+        },
         {
           "version": "1.0.2-2+62b5eb",
           "base_version": "1.0.2",
