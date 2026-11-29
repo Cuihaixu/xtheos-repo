@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "name": "IRemoteKit",
+  "id": "com.summer.iremotekit",
+  "package": "com.summer.iremotekit",
+  "version": "1.6.7-2+6a3d8d",
+  "base_version": "1.6.7",
+  "build": "2+6a3d8d",
+  "type": "dynamic",
+  "section": "Utilities",
+  "envs": [
+    "rootful",
+    "rootless",
+    "roothide"
+  ],
+  "author": "cu",
+  "authors": "cu",
+  "maintainer": "cu",
+  "description": "A jailbreak package (a command-line tool, a dynamic library) built with xtheos",
+  "depends": "com.summer.xtcommand (>= 1.0.0), mobilesubstrate",
+  "git_commit": "47cb09",
+  "built_at": "2026-11-29T15:22:16Z",
+  "origin": {
+    "kind": "dist",
+    "from": "/Users/cu/Documents/Reverse/ios-tools/IRemoteKit",
+    "commit": "205c27f-dirty",
+    "machine": "cu-cu-Mac-mini-035059",
+    "time": "2026-11-29T15:22:16Z"
+  },
+  "install_name": "/usr/lib/IRemoteKit.framework/IRemoteKit",
+  "hash": "18e03165492576fbcedb8031e0e051beb0ff693813a82b89a7d4c7ba1ca07b20",
+  "has_framework": true,
+  "has_skills": false,
+  "release_notes": "# IRemoteKit 1.6.6\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，统一导出三环境（rootful / rootless / roothide）成品包与通用 vendor 编译桩\n\n## 改进\n- 移除废弃的 IRemoteKit-mac Target，统一使用两层 vendor 搜索路径与 5 级包信息继承\n- 升级 3 个 DEBIAN/control（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）并锁定部署版本为 iOS 14.0\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+  "environments": {
+    "rootful": {
+      "arch": "iphoneos-arm",
+      "depends": [
+        "com.summer.xtcommand (>= 1.0.0)",
+        "mobilesubstrate"
+      ],
+      "deb": "debs/com.summer.iremotekit_1.6.7-2+6a3d8d_iphoneos-arm.deb",
+      "size": 825462,
+      "sha256": "331d3ff063d0b8c362e1c2443d93d9a64b8d4bfe6eb84142831ab661b64abae3"
+    },
+    "rootless": {
+      "arch": "iphoneos-arm64",
+      "depends": [
+        "com.summer.xtcommand (>= 1.0.0)",
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.iremotekit_1.6.7-2+6a3d8d_iphoneos-arm64.deb",
+      "size": 825486,
+      "sha256": "2716530dfb0106731115e6baf645326a362caf73d2a21d9dbfb3103833296eeb"
+    },
+    "roothide": {
+      "arch": "iphoneos-arm64e",
+      "depends": [
+        "com.summer.xtcommand (>= 1.0.0)",
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.iremotekit_1.6.7-2+6a3d8d_iphoneos-arm64e.deb",
+      "size": 825458,
+      "sha256": "6a9cfd131819bbf89b537e5b510696e6fd97ee42eba8c0c74ddd79eb5ac900e5"
+    }
+  }
+}
