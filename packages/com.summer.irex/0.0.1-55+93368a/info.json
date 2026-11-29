@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "name": "IREX",
+  "id": "com.summer.irex",
+  "package": "com.summer.irex",
+  "version": "0.0.1-55+93368a",
+  "base_version": "0.0.1",
+  "build": "55+93368a",
+  "type": "dynamic",
+  "section": "Utilities",
+  "envs": [
+    "rootful",
+    "rootless",
+    "roothide"
+  ],
+  "author": "cu",
+  "authors": "cu",
+  "maintainer": "cu",
+  "description": "A jailbreak package (a command-line tool, a dynamic library) built with xtheos",
+  "depends": "com.summer.xtcommand, com.summer.xttest (>= 0.0.1), com.summer.xttest-remote (>= 0.0.1), mobilesubstrate",
+  "git_commit": "93368a",
+  "built_at": "2026-11-29T12:01:51Z",
+  "origin": {
+    "kind": "dist",
+    "from": "/Users/cu/Documents/Reverse/ios-tools/IREX",
+    "commit": "93368a6",
+    "machine": "cu-cu-Mac-mini-035059",
+    "time": "2026-11-29T12:01:51Z"
+  },
+  "install_name": "/usr/lib/IREX.framework/IREX",
+  "hash": "d91eea46daa3d39885ea6e0dc2c007ee22dd7a9afa1a71b673e37f87d833e776",
+  "has_framework": true,
+  "has_skills": true,
+  "release_notes": "# IREX 0.0.1\n\n## 新功能\n- 三种越狱环境的开发包同时包含 IREX 动态库与 rex 命令行入口。\n\n## 改进\n- 无\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低部署版本为 iOS 14.0。",
+  "environments": {
+    "rootful": {
+      "arch": "iphoneos-arm",
+      "depends": [
+        "com.summer.xtcommand",
+        "com.summer.xttest (>= 0.0.1)",
+        "com.summer.xttest-remote (>= 0.0.1)",
+        "mobilesubstrate"
+      ],
+      "deb": "debs/com.summer.irex_0.0.1-55+93368a_iphoneos-arm.deb",
+      "size": 5544664,
+      "sha256": "3846da6fcf0068b32dcfd0dae66e6a09b4c26a3fbb1c194abddb3e4261145361"
+    },
+    "rootless": {
+      "arch": "iphoneos-arm64",
+      "depends": [
+        "com.summer.xtcommand",
+        "com.summer.xttest (>= 0.0.1)",
+        "com.summer.xttest-remote (>= 0.0.1)",
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.irex_0.0.1-55+93368a_iphoneos-arm64.deb",
+      "size": 5544696,
+      "sha256": "5b7cf3c15c609b9928d8f2eca4084844c450c8807d504aef08c572dbe33280ef"
+    },
+    "roothide": {
+      "arch": "iphoneos-arm64e",
+      "depends": [
+        "com.summer.xtcommand",
+        "com.summer.xttest (>= 0.0.1)",
+        "com.summer.xttest-remote (>= 0.0.1)",
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.irex_0.0.1-55+93368a_iphoneos-arm64e.deb",
+      "size": 5544668,
+      "sha256": "21bfcad60c9387fa52a851a2d2f0e64fcb95cf2c9c63d80aaf0f0b47b8e1df11"
+    }
+  }
+}
