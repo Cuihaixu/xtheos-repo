@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "name": "XTCommand",
+  "id": "com.summer.xtcommand",
+  "package": "com.summer.xtcommand",
+  "version": "1.4.0-1+3129ce",
+  "base_version": "1.4.0",
+  "build": "1+3129ce",
+  "type": "dynamic",
+  "section": "Utilities",
+  "envs": [
+    "rootful",
+    "rootless",
+    "roothide"
+  ],
+  "author": "cu",
+  "authors": "cu",
+  "maintainer": "cu",
+  "description": "A jailbreak package (a command-line tool, a dynamic library) built with xtheos",
+  "depends": "mobilesubstrate",
+  "git_commit": "f4404a",
+  "built_at": "2026-11-29T03:53:34Z",
+  "origin": {
+    "kind": "dist",
+    "from": "/private/tmp/xtcmd_pub_140_31647",
+    "commit": "f21184e-dirty",
+    "machine": "cu-cu-Mac-mini-035059",
+    "time": "2026-11-29T03:53:34Z"
+  },
+  "install_name": "/usr/lib/XTCommand.framework/XTCommand",
+  "hash": "09ca156eddaa8cefac345cbc7c6d21bf8700d57ba3abb0baca7d35a248b93da9",
+  "has_framework": true,
+  "has_skills": true,
+  "release_notes": "# XTCommand 1.3.0\n\n## 新功能\n- 完整接入 xtheos v1.0 打包与多源规范，统一导出三环境（rootful / rootless / roothide）成品包与通用 vendor 编译桩\n\n## 改进\n- 清理废弃的 XTCommand-mac Target，统一使用两层 vendor 搜索路径与 5 级包信息继承\n- 完善 DEBIAN/control 元数据（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）\n\n## 修复\n- 补齐 xtcmd CLI Target 的 arm64/arm64e 双架构配置，修复 rootless/roothide 环境缺 arm64e 切片问题\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+  "environments": {
+    "rootful": {
+      "arch": "iphoneos-arm",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "deb": "debs/com.summer.xtcommand_1.4.0-1+3129ce_iphoneos-arm.deb",
+      "size": 1517826,
+      "sha256": "c25170702cc121a3252c6c937b636c6c28dae26873dc58378e5604a95332abd1"
+    },
+    "rootless": {
+      "arch": "iphoneos-arm64",
+      "depends": [
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.xtcommand_1.4.0-1+3129ce_iphoneos-arm64.deb",
+      "size": 1517834,
+      "sha256": "92d33de6cd8f0dd258d222948828aa77fa84845764d0528b2572ffd6e2c87bb0"
+    },
+    "roothide": {
+      "arch": "iphoneos-arm64e",
+      "depends": [
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.xtcommand_1.4.0-1+3129ce_iphoneos-arm64e.deb",
+      "size": 1517820,
+      "sha256": "fb41428e3bd94a4911d378f8d29200b50c57b045062bb8d3431e24f928ef3211"
+    }
+  }
+}
