@@ -17,13 +17,13 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "最新版本 v0.2.3 更新内容",
+          "title": "最新版本 v0.2.4 更新内容",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# Conduit 0.2.3\n\n## 新功能\n- 适配 xtheos 1.0.0 规范，支持 rootful、rootless、roothide 三越狱环境全架构（arm64 / arm64e）自动出包与编译壳导出。\n- 单条消息载荷上限提升至 10MB，偏好存储单值上限提升至 1MB、单域上限提升至 10MB。\n\n## 改进\n- 守护进程与服务组件全面升级为原生 Xcode 多产物构建系统，支持目标依赖自动解析与符号防丢。\n- 完善三环境动态库编译壳（Conduit.framework、Conduit.tbd、头文件与导出符号）。\n\n## 修复\n- 修复复杂并发通信场景下服务端连接断开重连时状态不同步的问题。\n- 修复多 Target 组合出包时架构矩阵缺失的隐患。\n\n## 升级与兼容性\n- 向下兼容所有既有 Conduit 客户端 API，上层组件（如 harness）可直接无缝链接。",
+          "markdown": "# Conduit 0.2.4\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，统一导出三环境（rootful / rootless / roothide）成品包与通用 vendor 编译桩\n\n## 改进\n- 基于 origin/main (0.2.4) 统一迁移两层 vendor 搜索路径、5 级包信息继承与 6 个 DEBIAN/control（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）\n- 锁定部署版本为 iOS 14.0\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
           "useSpacing": true
         },
         {
@@ -38,12 +38,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.2.3"
+          "text": "0.2.4"
         },
         {
           "class": "DepictionTableTextView",
           "title": "构建",
-          "text": "6+e092cb"
+          "text": "4+7ef845"
         },
         {
           "class": "DepictionTableTextView",
@@ -68,7 +68,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "更新日期",
-          "text": "2026-11-21"
+          "text": "2026-11-30"
         }
       ]
     },
@@ -76,6 +76,27 @@
       "class": "DepictionStackView",
       "tabname": "更新记录",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.2.4  (2026-11-30)",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Build 4+7ef845",
+          "fontSize": 12,
+          "textColor": "#8E8E93",
+          "margins": "{2, 15, 4, 15}"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# Conduit 0.2.4\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，统一导出三环境（rootful / rootless / roothide）成品包与通用 vendor 编译桩\n\n## 改进\n- 基于 origin/main (0.2.4) 统一迁移两层 vendor 搜索路径、5 级包信息继承与 6 个 DEBIAN/control（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）\n- 锁定部署版本为 iOS 14.0\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v0.2.3  (2026-11-21)",

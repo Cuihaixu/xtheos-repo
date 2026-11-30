@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "name": "Conduit",
+  "id": "com.summer.conduit",
+  "package": "com.summer.conduit",
+  "version": "0.2.4-4+7ef845",
+  "base_version": "0.2.4",
+  "build": "4+7ef845",
+  "type": "dynamic",
+  "section": "System",
+  "envs": [
+    "rootful",
+    "rootless",
+    "roothide"
+  ],
+  "author": "cu",
+  "authors": "cu",
+  "maintainer": "cu",
+  "description": "A jailbreak package (a background daemon, a dynamic library, a jailbreak tweak) built with xtheos",
+  "depends": "mobilesubstrate",
+  "git_commit": "860eaf",
+  "built_at": "2026-11-30T03:38:43Z",
+  "origin": {
+    "kind": "dist",
+    "from": "/Users/cu/Documents/Reverse/ios-tools/Conduit-pub/Conduit",
+    "commit": "7ef8454-dirty",
+    "machine": "cu-cu-Mac-mini-035059",
+    "time": "2026-11-30T03:38:43Z"
+  },
+  "install_name": "/usr/lib/Conduit.framework/Conduit",
+  "hash": "74089d6f9f37a1f626c635dff2ab35499072e3d7cd95a445283973cf53d45b85",
+  "has_framework": true,
+  "has_skills": false,
+  "release_notes": "# Conduit 0.2.4\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，统一导出三环境（rootful / rootless / roothide）成品包与通用 vendor 编译桩\n\n## 改进\n- 基于 origin/main (0.2.4) 统一迁移两层 vendor 搜索路径、5 级包信息继承与 6 个 DEBIAN/control（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）\n- 锁定部署版本为 iOS 14.0\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+  "environments": {
+    "rootful": {
+      "arch": "iphoneos-arm",
+      "depends": [
+        "mobilesubstrate"
+      ],
+      "deb": "debs/com.summer.conduit_0.2.4-4+7ef845_iphoneos-arm.deb",
+      "size": 284004,
+      "sha256": "b7b795d5c9c53455722fc3ae191cb854dc93b4ac23349bd574e3ddd044c5af07"
+    },
+    "rootless": {
+      "arch": "iphoneos-arm64",
+      "depends": [
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.conduit_0.2.4-4+7ef845_iphoneos-arm64.deb",
+      "size": 284042,
+      "sha256": "b7a557c3cd365b26db92cf77e4b73b224b473abb9291e225b28d369cc7037bec"
+    },
+    "roothide": {
+      "arch": "iphoneos-arm64e",
+      "depends": [
+        "ellekit"
+      ],
+      "deb": "debs/com.summer.conduit_0.2.4-4+7ef845_iphoneos-arm64e.deb",
+      "size": 284008,
+      "sha256": "a829c87c6a68b53ea071fee063ba42d32b06544bbb653ceb16016d576adb4399"
+    }
+  }
+}
