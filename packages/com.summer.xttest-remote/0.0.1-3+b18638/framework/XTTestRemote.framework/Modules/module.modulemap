@@ -1,0 +1,6 @@
+framework module XTTestRemote {
+  umbrella header "XTTestRemote.h"
+  export *
+
+  module * { export * }
+}
