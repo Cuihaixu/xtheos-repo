@@ -1,0 +1,101 @@
+{
+  "minVersion": "0.7",
+  "tintColor": "#38BDF8",
+  "class": "DepictionTabView",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "A jailbreak package (a command-line tool, a Control Center module, a jailbreak tweak) built with xtheos",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "最新版本 v0.0.1 更新内容",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# XTControlCenter 0.0.1\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，支持三环境（rootful / rootless / roothide）统一本地打包与开发源发布\n\n## 改进\n- 升级全部 6 个 DEBIAN/control 模板（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）\n- 统一工程部署版本与 .gitignore 规则\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSubheaderView",
+          "title": "软件包信息",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "0.0.1"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "构建",
+          "text": "60+ad398d"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "支持环境",
+          "text": "rootful / rootless / roothide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "分类",
+          "text": "Utilities"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "cu"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "维护者",
+          "text": "cu"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "更新日期",
+          "text": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新记录",
+      "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.0.1  (2026-11-30)",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Build 60+ad398d",
+          "fontSize": 12,
+          "textColor": "#8E8E93",
+          "margins": "{2, 15, 4, 15}"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# XTControlCenter 0.0.1\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，支持三环境（rootful / rootless / roothide）统一本地打包与开发源发布\n\n## 改进\n- 升级全部 6 个 DEBIAN/control 模板（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）\n- 统一工程部署版本与 .gitignore 规则\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+          "useSpacing": true
+        }
+      ]
+    }
+  ],
+  "headerImage": "https://repo.iospkg.cn/assets/banner.png"
+}
