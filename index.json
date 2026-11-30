@@ -3,8 +3,8 @@
   "name": "xtheos",
   "description": "xtheos harness 源(com.summer.xtheos)",
   "keep_versions": 4,
-  "hash": "43e4af009e90644483d79fd53d1b70b7963bc775f97965dbdb3ee3f7cfe9066e",
-  "updated_at": "2026-11-30T03:38:52Z",
+  "hash": "883d52cd68ea1f285ad0a8d694c6171e8807ccd6730f9d9fff51a5129b9f6faf",
+  "updated_at": "2026-11-30T03:39:10Z",
   "packages": {
     "com.summer.chain3": {
       "id": "com.summer.chain3",
@@ -1561,9 +1561,9 @@
     "com.summer.xtcontrolcenter": {
       "id": "com.summer.xtcontrolcenter",
       "name": "XTControlCenter",
-      "current_version": "0.0.1-59+01c8db",
+      "current_version": "0.0.1-60+ad398d",
       "base_version": "0.0.1",
-      "hash": "1c8d38f7e3a4fa5759dd7d0383b28f4a6482bbc71ef42c22b5c756305d7d3c61",
+      "hash": "3bad26a456b3281b118daa79716f43197f73319d8dd45d8af17b498f45cf2dce",
       "section": "Utilities",
       "description": "A jailbreak package (a command-line tool, a Control Center module, a jailbreak tweak) built with xtheos",
       "author": "cu",
@@ -1580,9 +1580,9 @@
             "mobilesubstrate",
             "com.opa334.ccsupport"
           ],
-          "deb": "debs/com.summer.xtcontrolcenter_0.0.1-59+01c8db_iphoneos-arm.deb",
-          "size": 101012,
-          "sha256": "1cb391dd088a93f911733f89e23d73ee0678d7279ab84a3f8c2a7b1ab0107b87"
+          "deb": "debs/com.summer.xtcontrolcenter_0.0.1-60+ad398d_iphoneos-arm.deb",
+          "size": 100988,
+          "sha256": "1be870f0c1bacd6fe91d1137d5eaf8914920864d130e94157bfc5207eb445a09"
         },
         "rootless": {
           "arch": "iphoneos-arm64",
@@ -1592,9 +1592,9 @@
             "ellekit",
             "com.opa334.ccsupport"
           ],
-          "deb": "debs/com.summer.xtcontrolcenter_0.0.1-59+01c8db_iphoneos-arm64.deb",
-          "size": 101052,
-          "sha256": "825b051f7bfec61622e8e896acd60a865bb25dd9aa528c0a332af77baf7e030c"
+          "deb": "debs/com.summer.xtcontrolcenter_0.0.1-60+ad398d_iphoneos-arm64.deb",
+          "size": 101016,
+          "sha256": "7cf65172bd29def11712596638878092ca7d6114d4ba9eebf40adc4b8d084a9f"
         },
         "roothide": {
           "arch": "iphoneos-arm64e",
@@ -1604,12 +1604,58 @@
             "ellekit",
             "com.opa334.ccsupport"
           ],
-          "deb": "debs/com.summer.xtcontrolcenter_0.0.1-59+01c8db_iphoneos-arm64e.deb",
-          "size": 101018,
-          "sha256": "c413a57d89c51781fe8969c9a47d9643103ab061a70f70e5b97ce279477c5861"
+          "deb": "debs/com.summer.xtcontrolcenter_0.0.1-60+ad398d_iphoneos-arm64e.deb",
+          "size": 100986,
+          "sha256": "95e473d1155c176786408691898b80d91f7e50fa04a7d6fea0873c6f2699a7f8"
         }
       },
       "versions": [
+        {
+          "version": "0.0.1-60+ad398d",
+          "base_version": "0.0.1",
+          "hash": "3bad26a456b3281b118daa79716f43197f73319d8dd45d8af17b498f45cf2dce",
+          "release_notes": "# XTControlCenter 0.0.1\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，支持三环境（rootful / rootless / roothide）统一本地打包与开发源发布\n\n## 改进\n- 升级全部 6 个 DEBIAN/control 模板（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）\n- 统一工程部署版本与 .gitignore 规则\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+          "has_framework": false,
+          "has_skills": false,
+          "environments": {
+            "rootful": {
+              "arch": "iphoneos-arm",
+              "depends": [
+                "com.summer.conduit (>= 0.2.0)",
+                "com.summer.remotecanvas (>= 1.0.0)",
+                "mobilesubstrate",
+                "com.opa334.ccsupport"
+              ],
+              "deb": "debs/com.summer.xtcontrolcenter_0.0.1-60+ad398d_iphoneos-arm.deb",
+              "size": 100988,
+              "sha256": "1be870f0c1bacd6fe91d1137d5eaf8914920864d130e94157bfc5207eb445a09"
+            },
+            "rootless": {
+              "arch": "iphoneos-arm64",
+              "depends": [
+                "com.summer.conduit (>= 0.2.0)",
+                "com.summer.remotecanvas (>= 1.0.0)",
+                "ellekit",
+                "com.opa334.ccsupport"
+              ],
+              "deb": "debs/com.summer.xtcontrolcenter_0.0.1-60+ad398d_iphoneos-arm64.deb",
+              "size": 101016,
+              "sha256": "7cf65172bd29def11712596638878092ca7d6114d4ba9eebf40adc4b8d084a9f"
+            },
+            "roothide": {
+              "arch": "iphoneos-arm64e",
+              "depends": [
+                "com.summer.conduit (>= 0.2.0)",
+                "com.summer.remotecanvas (>= 1.0.0)",
+                "ellekit",
+                "com.opa334.ccsupport"
+              ],
+              "deb": "debs/com.summer.xtcontrolcenter_0.0.1-60+ad398d_iphoneos-arm64e.deb",
+              "size": 100986,
+              "sha256": "95e473d1155c176786408691898b80d91f7e50fa04a7d6fea0873c6f2699a7f8"
+            }
+          }
+        },
         {
           "version": "0.0.1-59+01c8db",
           "base_version": "0.0.1",
