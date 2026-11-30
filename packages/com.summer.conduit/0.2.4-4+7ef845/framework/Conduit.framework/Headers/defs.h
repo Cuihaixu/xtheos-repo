@@ -16,7 +16,7 @@ extern "C" {
 
 #define CONDUIT_VERSION_MAJOR 0
 #define CONDUIT_VERSION_MINOR 2
-#define CONDUIT_VERSION_PATCH 15
+#define CONDUIT_VERSION_PATCH 12
 
 /* 函数与 ObjC 类用 CONDUIT_API，常量用 CONDUIT_EXTERN——后者带 extern，
    否则头文件里的常量声明会成为暂定定义，多个编译单元引用即链接冲突。 */
