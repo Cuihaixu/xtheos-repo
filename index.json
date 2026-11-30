@@ -4,7 +4,7 @@
   "description": "xtheos harness 源(com.summer.xtheos)",
   "keep_versions": 4,
   "hash": "883d52cd68ea1f285ad0a8d694c6171e8807ccd6730f9d9fff51a5129b9f6faf",
-  "updated_at": "2026-11-30T03:39:20Z",
+  "updated_at": "2026-11-30T03:39:46Z",
   "packages": {
     "com.summer.chain3": {
       "id": "com.summer.chain3",
