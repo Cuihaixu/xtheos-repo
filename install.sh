@@ -59,6 +59,14 @@ cleanup_on_failure() {
             printf '  已清理半成品 Xcode 模板软链\n' >&2
         fi
     fi
+    if [ -L "$HOME/Library/Developer/Xcode/Templates/File Templates/xtheos" ]; then
+        local ft_link
+        ft_link="$(readlink "$HOME/Library/Developer/Xcode/Templates/File Templates/xtheos" 2>/dev/null || true)"
+        if [ "$ft_link" = "$ROOT/templates/File Templates" ]; then
+            rm -f "$HOME/Library/Developer/Xcode/Templates/File Templates/xtheos"
+            printf '  已清理半成品 Xcode 文件模板软链\n' >&2
+        fi
+    fi
     printf '\033[1;31mxtheos 安装已安全回滚，未在系统中留下残余脏数据。\033[0m\n' >&2
 }
 trap cleanup_on_failure EXIT
