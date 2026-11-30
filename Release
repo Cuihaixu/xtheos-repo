@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: xtheos package repository
-Date: Mon, 30 Nov 2026 03:40:32 UTC
+Date: Mon, 30 Nov 2026 03:40:56 UTC
 MD5Sum:
- 496d9854002702a8bbd5913626abb81d     2577 Packages.gz
- e862426ad15c9efd6e821f70635660fc     2811 Packages.bz2
+ fbdcc024181c3258a00eca3181f778b4     2960 Packages.gz
+ d789873f51053003032fbd85e35d78cb     3150 Packages.bz2
 SHA1:
- 451c6f66ae00efef0e4be69a8fc7e479854b494c     2577 Packages.gz
- fbf1209b5fec4c1c840c67f60c0eff04e125493d     2811 Packages.bz2
+ 698d81f6cd74a913fc1b542578cb0ca5c10b4c89     2960 Packages.gz
+ 7e024be3a22773113b3ce7dadb8928d49b6a4b65     3150 Packages.bz2
 SHA256:
- 7aa7d9c4fb6c74e0994cde2deeef7c8e99c61e6c08452c0f966a382b1686a7a0     2577 Packages.gz
- 060da7f1ead4c1292fa661fd0b7728f95b21a1a1030e9d050c0d07cad01cc5ec     2811 Packages.bz2
+ cf3e1da974c478bd53e3c4b5caf6a39097aed11a777560ba8db78102046ca455     2960 Packages.gz
+ 698fc5d0640fe3455e2221a3055292646322a6b97ed731d7179496915b647c6c     3150 Packages.bz2
