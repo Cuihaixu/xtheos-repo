@@ -1,0 +1,5 @@
+a2c6ce6eb7eae72cd5dcb3a9e18258eda5abefd9ac3522d3cdd5335f1b197a44  RELEASE_NOTES.md
+fa69651c88cabc85932ead59399953cfe51842112849ba00e5b31fc595310de0  debs/com.summer.xtcontrolcenter_0.0.3-1+9588db_iphoneos-arm.deb
+5668c5c72a00f22e7354aa049bdf877b85ec1b9ad995fa68bd8d4870c7976462  debs/com.summer.xtcontrolcenter_0.0.3-1+9588db_iphoneos-arm64.deb
+631942f1f89f42a936fe0a901e88246c30bb2c0ddc69803d19d38a3e4515b000  debs/com.summer.xtcontrolcenter_0.0.3-1+9588db_iphoneos-arm64e.deb
+99e8cf8e2d550ea788dcbf7dfa9922f2a3706853e04b55d4495ed53fb59639e1  info.json
