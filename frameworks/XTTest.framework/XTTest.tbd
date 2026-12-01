@@ -1,0 +1,11 @@
+--- !tapi-tbd
+tbd-version:     4
+targets:         [ arm64-ios, arm64e-ios ]
+flags:           [ not_app_extension_safe ]
+install-name:    '@rpath/XTTest.dylib'
+current-version: 0.0.1
+exports:
+  - targets:         [ arm64-ios, arm64e-ios ]
+    symbols:         [ _XTTestScopeToString, _XTRequireDeb, _XTRequireCustom, _XTRequireApp, _XTRequireFile, _XTTestVersionString, _XTTestVersionNumber ]
+    objc-classes:    [ XTTestCaseRecord, XTTestModuleRecord, XTTestRunner, XTRequirement, XTTestCaseResult, XTConsoleTestObserver, XTRemoteClient, XTTestCase, XTJSONTestObserver, XTTestCatalog, XTModuleSpec, XTTestValidationIssue, XTTestCommand, XTTestSpec ]
+...

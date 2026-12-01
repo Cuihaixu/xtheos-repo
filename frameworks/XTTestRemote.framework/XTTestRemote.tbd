@@ -1,0 +1,12 @@
+--- !tapi-tbd
+tbd-version:     4
+targets:         [ arm64-ios, arm64e-ios ]
+flags:           [ not_app_extension_safe ]
+install-name:    '@rpath/XTTestRemote.dylib'
+current-version: 0.0.1
+exports:
+  - targets:         [ arm64-ios, arm64e-ios ]
+    symbols:         [ __XTRecordSkip, __XTRecordWarning, _XTRemoteValidateIdentifier, __XTRaiseSkipException, __XTFormatScalarValue, __XTExecuteExpectFailure, _XTRemoteServiceNameForIdentifier, __XTRecordAssertionFailure, __XTFormatMessage, __XTIsControlException, __XTRaiseAbortException, _XTTestRemoteVersionNumber, _XTRemoteProtocolActionSetUp, _XTRemoteProtocolHostBundleIDKey, _XTRemoteProtocolActionProbe, _XTRemoteProtocolActionTest, _XTRemoteProtocolIssuesKey, _XTRemoteProtocolActionTearDown, _XTRemoteProtocolWarningsKey, _XTRemoteProtocolActionKey, _XTTestRemoteVersionString, _XTRemoteProtocolHostPIDKey, _XTRemoteProtocolErrorKey, _XTRemoteProtocolAttachmentsKey, _XTRemoteProtocolSkipReasonKey, _XTRemoteServicePrefix, _XTRemoteProtocolSkippedKey, _XTRemoteProtocolTimeoutKey, _XTRemoteProtocolOKKey, _XTRemoteProtocolHostProcessKey, _XTTestRemoteIssuePayloadLimit, _XTRemoteProtocolTokenKey ]
+    objc-classes:    [ _XTRemoteSession, XTTestIssue, XTTestExecutionContext, XTWaiter, XTRemoteCase, XTTestExpectation, XTAttachment, _XTExpectFailureFrame, XTPredicateExpectation ]
+    objc-ivars:      [ XTTestExpectation._stateLock, XTTestExpectation._fulfillmentCount, XTTestExpectation._waiter, XTTestExpectation._hasCompleted ]
+...

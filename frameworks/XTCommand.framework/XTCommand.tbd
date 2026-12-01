@@ -1,0 +1,12 @@
+--- !tapi-tbd
+tbd-version:     4
+targets:         [ arm64-ios, arm64e-ios ]
+flags:           [ not_app_extension_safe ]
+install-name:    '@rpath/XTCommand.dylib'
+exports:
+  - targets:         [ arm64-ios, arm64e-ios ]
+    symbols:         [ _xtcommand_store_load_shortcuts, _xtcommand_store_remove_shortcut, _XTResolveUserPath, _xtcommand_store_set_shortcut, _XTCommandMain, _xtcommand_resolve_user_path, _xtcommand_store_path, _XTCommandVersionString, _XTCommandVersionNumber ]
+    objc-classes:    [ XTCommandContext, XTMountGroup, XTOptionGroup, XTValidator, XTOption, XTCommand ]
+    objc-ivars:      [ XTCommand._rootApp, XTCommand._commandsByApp, XTOption._integerValues, XTOption._integerValue, XTOption._stringValue, XTCommand._cli, XTCommand._configOption, XTOption._cli, XTOption._doubleValues, XTOption._doubleValue, XTOption._stringValues, XTCommand._subcommands, XTOptionGroup._cli ]
+    weak-symbols:    [ __ZN3CLI14PositiveNumberE, __ZGVN3CLI17ExistingDirectoryE, __ZN3CLI17ExistingDirectoryE, __ZN3CLI15NonexistentPathE, __ZN3CLI12ExistingPathE, __ZNSt3__119piecewise_constructE, __ZGVN3CLI12ExistingFileE, __ZN3CLI12ExistingFileE, __ZGVN3CLI12ExistingPathE, __ZGVN3CLI14PositiveNumberE, __ZN3CLI9ValidIPV4E, __ZGVN3CLI6NumberE, __ZN3CLI6NumberE, __ZN3CLI13EscapedStringE, __ZGVN3CLI13EscapedStringE, __ZN3CLI17NonNegativeNumberE, __ZGVN3CLI9ValidIPV4E, __ZGVN3CLI17NonNegativeNumberE, __ZGVN3CLI15NonexistentPathE ]
+...

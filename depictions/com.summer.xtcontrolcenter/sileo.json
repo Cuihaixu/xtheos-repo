@@ -17,13 +17,13 @@
         },
         {
           "class": "DepictionSubheaderView",
-          "title": "最新版本 v0.0.1 更新内容",
+          "title": "最新版本 v0.0.2 更新内容",
           "useBoldText": true,
           "useBottomMargin": false
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "# XTControlCenter 0.0.1\n\n## 新功能\n- 接入 xtheos v1.0 打包与多源规范，支持三环境（rootful / rootless / roothide）统一本地打包与开发源发布\n\n## 改进\n- 升级全部 6 个 DEBIAN/control 模板（Name 继承、Author、X-XTheos-Env、X-XTheos-Build）\n- 统一工程部署版本与 .gitignore 规则\n\n## 修复\n- 无\n\n## 升级与兼容性\n- 最低系统部署版本锁定为 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+          "markdown": "# XTControlCenter 0.0.2\n\n## 新功能\n- 新增 `Modules` 目录与 plist 的 vnode 自动监听与 250 ms 防抖热刷新，安装、修改或卸载声明式开关无需手动通知或 Respring\n- 支持跨插件通用声明式 Bundle ID 的生成包装归属记录与卸载自动清理，同时保护系统及第三方原生控制中心模块\n\n## 改进\n- `XTCCModuleEngine` 区分系统只读模板目录与 `SpringBoard` 沙盒可写托管目录（回退至 `Caches/com.apple.springboard/XTControlCenter/Bundles`），跨目录通过绝对路径软链复用 `XTTestModule`\n- 模块仓库元数据热更新后自动通知 `CCSModuleSettingsProvider` 观察者并按可写托管目录去重，配置变更时解绑旧偏好域\n\n## 修复\n- 修复 `SpringBoard` 沙盒拦截写入 jbroot 目录导致已有 `XTCC_*.bundle` 被标为 `inactive` 并从控制中心全部移除的问题\n- 为 `XTTestModule` 补齐 `-framework xtheos` 静态链接，解决运行期 `dlopen` 报错 `symbol not found in flat namespace '_xtheos_jbroot'`\n\n## 升级与兼容性\n- 最低系统部署版本保持 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
           "useSpacing": true
         },
         {
@@ -38,12 +38,12 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "0.0.1"
+          "text": "0.0.2"
         },
         {
           "class": "DepictionTableTextView",
           "title": "构建",
-          "text": "60+ad398d"
+          "text": "1+7dba43"
         },
         {
           "class": "DepictionTableTextView",
@@ -68,7 +68,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "更新日期",
-          "text": "2026-11-30"
+          "text": "2026-12-01"
         }
       ]
     },
@@ -76,6 +76,27 @@
       "class": "DepictionStackView",
       "tabname": "更新记录",
       "views": [
+        {
+          "class": "DepictionSubheaderView",
+          "title": "v0.0.2  (2026-12-01)",
+          "useBoldText": true,
+          "useBottomMargin": false
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Build 1+7dba43",
+          "fontSize": 12,
+          "textColor": "#8E8E93",
+          "margins": "{2, 15, 4, 15}"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# XTControlCenter 0.0.2\n\n## 新功能\n- 新增 `Modules` 目录与 plist 的 vnode 自动监听与 250 ms 防抖热刷新，安装、修改或卸载声明式开关无需手动通知或 Respring\n- 支持跨插件通用声明式 Bundle ID 的生成包装归属记录与卸载自动清理，同时保护系统及第三方原生控制中心模块\n\n## 改进\n- `XTCCModuleEngine` 区分系统只读模板目录与 `SpringBoard` 沙盒可写托管目录（回退至 `Caches/com.apple.springboard/XTControlCenter/Bundles`），跨目录通过绝对路径软链复用 `XTTestModule`\n- 模块仓库元数据热更新后自动通知 `CCSModuleSettingsProvider` 观察者并按可写托管目录去重，配置变更时解绑旧偏好域\n\n## 修复\n- 修复 `SpringBoard` 沙盒拦截写入 jbroot 目录导致已有 `XTCC_*.bundle` 被标为 `inactive` 并从控制中心全部移除的问题\n- 为 `XTTestModule` 补齐 `-framework xtheos` 静态链接，解决运行期 `dlopen` 报错 `symbol not found in flat namespace '_xtheos_jbroot'`\n\n## 升级与兼容性\n- 最低系统部署版本保持 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionSubheaderView",
           "title": "v0.0.1  (2026-11-30)",

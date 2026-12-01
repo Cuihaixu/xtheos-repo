@@ -1,0 +1,72 @@
+{
+  "format": 1,
+  "name": "XTControlCenter",
+  "id": "com.summer.xtcontrolcenter",
+  "package": "com.summer.xtcontrolcenter",
+  "version": "0.0.2-1+7dba43",
+  "base_version": "0.0.2",
+  "build": "1+7dba43",
+  "type": "package",
+  "section": "Utilities",
+  "envs": [
+    "rootful",
+    "rootless",
+    "roothide"
+  ],
+  "author": "cu",
+  "authors": "cu",
+  "maintainer": "cu",
+  "description": "A jailbreak package (a command-line tool, a Control Center module, a jailbreak tweak) built with xtheos",
+  "depends": "com.summer.conduit (>= 0.2.0), com.summer.remotecanvas (>= 1.0.0), mobilesubstrate, com.opa334.ccsupport",
+  "git_commit": "7dba43",
+  "built_at": "2026-12-01T16:49:59Z",
+  "origin": {
+    "kind": "dist",
+    "from": "/Users/cu/Documents/Reverse/ios-tools/XTControlCenter",
+    "commit": "7dba43f",
+    "machine": "cu-cu-Mac-mini-035059",
+    "time": "2026-12-01T16:49:59Z"
+  },
+  "hash": "2805f096297f1b05a8884813855479c1814a798376f307fe5bd7d6a7564ad07d",
+  "has_framework": false,
+  "has_skills": false,
+  "release_notes": "# XTControlCenter 0.0.2\n\n## 新功能\n- 新增 `Modules` 目录与 plist 的 vnode 自动监听与 250 ms 防抖热刷新，安装、修改或卸载声明式开关无需手动通知或 Respring\n- 支持跨插件通用声明式 Bundle ID 的生成包装归属记录与卸载自动清理，同时保护系统及第三方原生控制中心模块\n\n## 改进\n- `XTCCModuleEngine` 区分系统只读模板目录与 `SpringBoard` 沙盒可写托管目录（回退至 `Caches/com.apple.springboard/XTControlCenter/Bundles`），跨目录通过绝对路径软链复用 `XTTestModule`\n- 模块仓库元数据热更新后自动通知 `CCSModuleSettingsProvider` 观察者并按可写托管目录去重，配置变更时解绑旧偏好域\n\n## 修复\n- 修复 `SpringBoard` 沙盒拦截写入 jbroot 目录导致已有 `XTCC_*.bundle` 被标为 `inactive` 并从控制中心全部移除的问题\n- 为 `XTTestModule` 补齐 `-framework xtheos` 静态链接，解决运行期 `dlopen` 报错 `symbol not found in flat namespace '_xtheos_jbroot'`\n\n## 升级与兼容性\n- 最低系统部署版本保持 iOS 14.0，兼容 rootful / rootless / roothide 全环境",
+  "environments": {
+    "rootful": {
+      "arch": "iphoneos-arm",
+      "depends": [
+        "com.summer.conduit (>= 0.2.0)",
+        "com.summer.remotecanvas (>= 1.0.0)",
+        "mobilesubstrate",
+        "com.opa334.ccsupport"
+      ],
+      "deb": "debs/com.summer.xtcontrolcenter_0.0.2-1+7dba43_iphoneos-arm.deb",
+      "size": 126174,
+      "sha256": "7777338d1185860e3f650a58c84d39ee45bb420c7d9db78d5f56cde412463d91"
+    },
+    "rootless": {
+      "arch": "iphoneos-arm64",
+      "depends": [
+        "com.summer.conduit (>= 0.2.0)",
+        "com.summer.remotecanvas (>= 1.0.0)",
+        "ellekit",
+        "com.opa334.ccsupport"
+      ],
+      "deb": "debs/com.summer.xtcontrolcenter_0.0.2-1+7dba43_iphoneos-arm64.deb",
+      "size": 126268,
+      "sha256": "12768d418a1e60721866085cb2e584415f1cdc77a014269615fc9549b75327c4"
+    },
+    "roothide": {
+      "arch": "iphoneos-arm64e",
+      "depends": [
+        "com.summer.conduit (>= 0.2.0)",
+        "com.summer.remotecanvas (>= 1.0.0)",
+        "ellekit",
+        "com.opa334.ccsupport"
+      ],
+      "deb": "debs/com.summer.xtcontrolcenter_0.0.2-1+7dba43_iphoneos-arm64e.deb",
+      "size": 126176,
+      "sha256": "855018f3528ab4fef756fd9bf656574f12d6463a5fd034f7c524f9ef5ee0dbe8"
+    }
+  }
+}

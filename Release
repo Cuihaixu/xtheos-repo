@@ -6,13 +6,13 @@ Codename: ios
 Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: xtheos package repository
-Date: Mon, 30 Nov 2026 03:42:14 UTC
+Date: Tue, 01 Dec 2026 16:50:58 UTC
 MD5Sum:
- 347a789383a5b898cd5277475b11d182     4157 Packages.gz
- cbe08f02f4273eea2620b9fec687f0df     4168 Packages.bz2
+ 893b6c559c11a26efefbdf4d6834f9f6     4494 Packages.gz
+ bf624b11588a90567f94f5a31cadca8c     4504 Packages.bz2
 SHA1:
- 1092c562a827f17a7c10d43e4cfd856c19c44643     4157 Packages.gz
- d2fcc5911cb9c76754a306947abee9ebc882cb51     4168 Packages.bz2
+ ea987e80dda2addf0dd6b0f188cd7f23d758a078     4494 Packages.gz
+ 07eb77f5acc005a4672d44a3dd6e26637b212a87     4504 Packages.bz2
 SHA256:
- 9f8e0b1c48e0a48d7c4f2cb70be428195b6773190c331b9d6d49d5b90fbecd64     4157 Packages.gz
- 6fcf9d7cf3c5e69819ac23c625a253a778a3e57c85d16aa272d11c9d95eb2a5b     4168 Packages.bz2
+ 071daf201fa97b4f2ec893a8793637dc265491830d58ae3d473fba8f72126b2e     4494 Packages.gz
+ 57303811fc5aad6618c72a216195d923a1082000be41fd89ae2010a7271a3bee     4504 Packages.bz2
